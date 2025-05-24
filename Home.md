@@ -1,9 +1,9 @@
-**📚 KomiQ - Manga Reader for Android & Android TV**
+**📚 KomiQ - Manga Reader for Android**
 ====================================================
 
 > _“Manga meets music, in a cross-platform reading experience crafted with love.”_
 
-**KomiQ** is a powerful, Flutter-based manga reader app designed for both Android smartphones and Android TV devices. It seamlessly integrates **WebView manga reading**, a **music player** with support for local files and YouTube, **auto-scrolling**, and a rich UI designed for immersive experiences — whether you’re on the couch with a remote or on-the-go with your phone.
+**KomiQ** is a powerful, Flutter-based manga reader app designed for Android smartphones. It seamlessly integrates **WebView manga reading**, a **music player** with support for local files and YouTube, **auto-scrolling**, and a rich UI designed for immersive experiences — whether you’re on the couch with a remote or on-the-go with your phone.
 
 **🚀 Features**
 ---------------
@@ -85,4 +85,4 @@ Made with ❤️ by **Rahul Babu M P**
 
 📧 rahulbabuoffl@gmail.com
 
-This is _not_ just another reader — it’s **KomiQ**, where manga and music fall in love.
+> _"This is _not_ just another reader — it’s **KomiQ**, where manga and music fall in love.”_
